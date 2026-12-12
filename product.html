@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنتج | TechStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">TechStore</a>
+    <form class="search" action="products.html">
+      <input id="search" name="q" type="search" placeholder="ابحث عن منتج..." aria-label="بحث">
+      <button>🔍</button>
+    </form>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="favorites.html">♥ المفضلة</a>
+      <a href="login.html">دخول</a>
+      <button type="button" id="theme" aria-label="تغيير الوضع">🌙</button>
+      <a href="cart.html">🛒 <span id="count">0</span></a>
+    </nav>
+  </header>
+  <main>
+    <div id="product"></div>
+    <h2>منتجات شبهه</h2>
+    <div class="grid" id="related"></div>
+  </main>
+  <footer id="contact">© 2026 TechStore — مشروع تعليمي من تصميم منه الله الصعيدي</footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

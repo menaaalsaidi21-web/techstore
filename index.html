@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرئيسية | TechStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">TechStore</a>
+    <form class="search" action="products.html">
+      <input id="search" name="q" type="search" placeholder="ابحث عن منتج..." aria-label="بحث">
+      <button>🔍</button>
+    </form>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="favorites.html">♥ المفضلة</a>
+      <a href="login.html">دخول</a>
+      <button type="button" id="theme" aria-label="تغيير الوضع">🌙</button>
+      <a href="cart.html">🛒 <span id="count">0</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="slide active"><img src="images/banner2.jpg" alt="لابتوبات Surface"><div class="caption"><h1>أحدث الإلكترونيات بين يديك</h1><a href="products.html">تسوق الآن</a></div></div>
+      <div class="slide"><img src="images/dell.jpg" alt="لابتوب وتابلت"><div class="caption"><h1>لابتوبات وأجهزة لوحية</h1><a href="products.html?cat=computer">شوف اللابتوبات</a></div></div>
+    </section>
+    <h2>تسوق حسب القسم</h2>
+    <div class="grid cats">
+      <a class="card" href="products.html?cat=phone"><img src="images/p0.jpg" alt=""><h3>موبايلات</h3></a>
+      <a class="card" href="products.html?cat=computer"><img src="images/p13.jpg" alt=""><h3>لابتوب وكمبيوتر</h3></a>
+      <a class="card" href="products.html?cat=audio"><img src="images/p5.jpg" alt=""><h3>سماعات</h3></a>
+      <a class="card" href="products.html?cat=camera"><img src="images/p24.jpg" alt=""><h3>كاميرات</h3></a>
+      <a class="card" href="products.html?cat=tv"><img src="images/p42.jpg" alt=""><h3>شاشات</h3></a>
+      <a class="card" href="products.html?cat=home"><img src="images/p51.jpg" alt=""><h3>أجهزة منزلية</h3></a>
+    </div>
+  </main>
+  <footer id="contact">© 2026 TechStore — مشروع تعليمي من تصميم منه الله الصعيدي</footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
